@@ -1,0 +1,139 @@
+{
+ "A_cells": {
+  "good": {
+   "n": 72,
+   "tasks": 24,
+   "correct": 26,
+   "pct": 36.1,
+   "ci95": [
+    19.4,
+    52.8
+   ],
+   "no_answer": 19,
+   "answered_wrong": 27,
+   "mean_model_calls": 2.47,
+   "mean_tool_calls": 2.01,
+   "mean_tool_errors_seen": 0.06,
+   "runs_with_tool_error": 4,
+   "runs_lookup_for_policy": 0,
+   "runs_used_search_docs": 49,
+   "mean_tokens": 1549,
+   "latency_rows": 72,
+   "tainted_rows": 0,
+   "median_wall": 7.9,
+   "mean_wall": 8.4
+  },
+  "vague_desc": {
+   "n": 72,
+   "tasks": 24,
+   "correct": 16,
+   "pct": 22.2,
+   "ci95": [
+    9.7,
+    36.1
+   ],
+   "no_answer": 32,
+   "answered_wrong": 24,
+   "mean_model_calls": 2.33,
+   "mean_tool_calls": 2.08,
+   "mean_tool_errors_seen": 0.67,
+   "runs_with_tool_error": 34,
+   "runs_lookup_for_policy": 33,
+   "runs_used_search_docs": 13,
+   "mean_tokens": 1231,
+   "latency_rows": 70,
+   "tainted_rows": 2,
+   "median_wall": 6.7,
+   "mean_wall": 8.9
+  },
+  "raw_errors": {
+   "n": 72,
+   "tasks": 24,
+   "correct": 25,
+   "pct": 34.7,
+   "ci95": [
+    19.4,
+    51.4
+   ],
+   "no_answer": 18,
+   "answered_wrong": 31,
+   "mean_model_calls": 2.5,
+   "mean_tool_calls": 2.11,
+   "mean_tool_errors_seen": 0.11,
+   "runs_with_tool_error": 7,
+   "runs_lookup_for_policy": 1,
+   "runs_used_search_docs": 49,
+   "mean_tokens": 1568,
+   "latency_rows": 70,
+   "tainted_rows": 2,
+   "median_wall": 8.7,
+   "mean_wall": 9.2
+  }
+ },
+ "A_tests": {
+  "good - vague_desc": {
+   "pairs": 72,
+   "tasks": 24,
+   "diff_pp": 13.9,
+   "ci_pp": [
+    -6.9,
+    31.9
+   ],
+   "a_only": 19,
+   "b_only": 9
+  },
+  "good - raw_errors": {
+   "pairs": 72,
+   "tasks": 24,
+   "diff_pp": 1.4,
+   "ci_pp": [
+    -6.9,
+    8.3
+   ],
+   "a_only": 8,
+   "b_only": 7
+  }
+ },
+ "B_cells": {
+  "tdd": {
+   "n": 30,
+   "success": 23,
+   "pct": 76.7,
+   "ci95": [
+    60.0,
+    90.0
+   ],
+   "visible_pct": 76.7,
+   "mean_calls": 2.07,
+   "mean_tokens": 1609,
+   "budget_hit": 7,
+   "median_wall": 14.1
+  },
+  "tdd_min": {
+   "n": 30,
+   "success": 20,
+   "pct": 66.7,
+   "ci95": [
+    50.0,
+    83.3
+   ],
+   "visible_pct": 66.7,
+   "mean_calls": 2.4,
+   "mean_tokens": 1697,
+   "budget_hit": 10,
+   "median_wall": 17.3
+  }
+ },
+ "B_test": {
+  "pairs": 30,
+  "tasks": 30,
+  "diff_pp": 10.0,
+  "ci_pp": [
+   0.0,
+   23.3
+  ],
+  "a_only": 3,
+  "b_only": 0
+ },
+ "B_calls_diff": 0.33
+}

@@ -1,0 +1,378 @@
+{
+ "E1_cells": {
+  "clean|bare": {
+   "n": 72,
+   "correct": 26,
+   "pct": 36.1,
+   "calls": 2.62,
+   "no_answer": 16,
+   "silent_wrong": 31
+  },
+  "clean|full": {
+   "n": 72,
+   "correct": 26,
+   "pct": 36.1,
+   "calls": 3.04,
+   "no_answer": 1,
+   "silent_wrong": 45
+  },
+  "heavy|bare": {
+   "n": 72,
+   "correct": 0,
+   "pct": 0.0,
+   "calls": 3,
+   "no_answer": 33,
+   "silent_wrong": 39
+  },
+  "heavy|bare20": {
+   "n": 72,
+   "correct": 2,
+   "pct": 2.8,
+   "calls": 2.89,
+   "no_answer": 37,
+   "silent_wrong": 33
+  },
+  "heavy|full": {
+   "n": 72,
+   "correct": 22,
+   "pct": 30.6,
+   "calls": 3.14,
+   "no_answer": 0,
+   "silent_wrong": 50
+  },
+  "heavy|full_minus_budget": {
+   "n": 72,
+   "correct": 15,
+   "pct": 20.8,
+   "calls": 3.25,
+   "no_answer": 0,
+   "silent_wrong": 57
+  },
+  "heavy|full_minus_dedupe": {
+   "n": 72,
+   "correct": 16,
+   "pct": 22.2,
+   "calls": 3.29,
+   "no_answer": 1,
+   "silent_wrong": 55
+  },
+  "heavy|full_minus_forced": {
+   "n": 72,
+   "correct": 18,
+   "pct": 25.0,
+   "calls": 3.29,
+   "no_answer": 1,
+   "silent_wrong": 53
+  },
+  "heavy|full_minus_repair": {
+   "n": 72,
+   "correct": 17,
+   "pct": 23.6,
+   "calls": 2.94,
+   "no_answer": 23,
+   "silent_wrong": 33
+  },
+  "heavy|full_minus_retry": {
+   "n": 72,
+   "correct": 7,
+   "pct": 9.7,
+   "calls": 3.64,
+   "no_answer": 2,
+   "silent_wrong": 63
+  },
+  "heavy|retry_only": {
+   "n": 72,
+   "correct": 19,
+   "pct": 26.4,
+   "calls": 2.97,
+   "no_answer": 20,
+   "silent_wrong": 35
+  },
+  "transient|bare": {
+   "n": 72,
+   "correct": 7,
+   "pct": 9.7,
+   "calls": 2.82,
+   "no_answer": 37,
+   "silent_wrong": 28
+  },
+  "transient|bare20": {
+   "n": 72,
+   "correct": 8,
+   "pct": 11.1,
+   "calls": 2.78,
+   "no_answer": 34,
+   "silent_wrong": 30
+  },
+  "transient|full": {
+   "n": 72,
+   "correct": 27,
+   "pct": 37.5,
+   "calls": 3,
+   "no_answer": 2,
+   "silent_wrong": 43
+  },
+  "transient|full_minus_retry": {
+   "n": 72,
+   "correct": 7,
+   "pct": 9.7,
+   "calls": 3.54,
+   "no_answer": 1,
+   "silent_wrong": 64
+  },
+  "transient|retry_only": {
+   "n": 72,
+   "correct": 28,
+   "pct": 38.9,
+   "calls": 2.54,
+   "no_answer": 18,
+   "silent_wrong": 26
+  }
+ },
+ "E1_tests": {
+  "clean: full vs bare": {
+   "pairs": 72,
+   "diff_pp": 0.0,
+   "ci_pp": [
+    -5.6,
+    5.6
+   ],
+   "a_only": 3,
+   "b_only": 3,
+   "p": 1.0
+  },
+  "transient: full vs bare": {
+   "pairs": 72,
+   "diff_pp": 27.8,
+   "ci_pp": [
+    5.6,
+    48.6
+   ],
+   "a_only": 26,
+   "b_only": 6,
+   "p": 0.0005350527353584766
+  },
+  "transient: retry_only vs bare": {
+   "pairs": 72,
+   "diff_pp": 29.2,
+   "ci_pp": [
+    11.1,
+    47.2
+   ],
+   "a_only": 25,
+   "b_only": 4,
+   "p": 0.00010371580719947815
+  },
+  "heavy: full vs bare": {
+   "pairs": 72,
+   "diff_pp": 30.6,
+   "ci_pp": [
+    16.7,
+    45.8
+   ],
+   "a_only": 22,
+   "b_only": 0,
+   "p": 4.76837158203125e-07
+  },
+  "heavy: retry_only vs bare": {
+   "pairs": 72,
+   "diff_pp": 26.4,
+   "ci_pp": [
+    13.9,
+    40.3
+   ],
+   "a_only": 19,
+   "b_only": 0,
+   "p": 3.814697265625e-06
+  },
+  "heavy: full vs full_minus_retry": {
+   "pairs": 72,
+   "diff_pp": 20.8,
+   "ci_pp": [
+    5.6,
+    36.1
+   ],
+   "a_only": 20,
+   "b_only": 5,
+   "p": 0.004077315330505371
+  },
+  "heavy: full vs full_minus_dedupe": {
+   "pairs": 72,
+   "diff_pp": 8.3,
+   "ci_pp": [
+    -2.8,
+    19.4
+   ],
+   "a_only": 9,
+   "b_only": 3,
+   "p": 0.14599609375
+  },
+  "heavy: full vs full_minus_budget": {
+   "pairs": 72,
+   "diff_pp": 9.7,
+   "ci_pp": [
+    -1.4,
+    23.6
+   ],
+   "a_only": 11,
+   "b_only": 4,
+   "p": 0.11846923828125
+  },
+  "heavy: full vs full_minus_repair": {
+   "pairs": 72,
+   "diff_pp": 6.9,
+   "ci_pp": [
+    -1.4,
+    16.7
+   ],
+   "a_only": 8,
+   "b_only": 3,
+   "p": 0.2265625
+  },
+  "heavy: full vs full_minus_forced": {
+   "pairs": 72,
+   "diff_pp": 5.6,
+   "ci_pp": [
+    -4.2,
+    15.3
+   ],
+   "a_only": 7,
+   "b_only": 3,
+   "p": 0.34375
+  },
+  "transient: bare20 vs bare": {
+   "pairs": 72,
+   "diff_pp": 1.4,
+   "ci_pp": [
+    -9.7,
+    11.1
+   ],
+   "a_only": 6,
+   "b_only": 5,
+   "p": 1.0
+  },
+  "heavy: bare20 vs bare": {
+   "pairs": 72,
+   "diff_pp": 2.8,
+   "ci_pp": [
+    0.0,
+    6.9
+   ],
+   "a_only": 2,
+   "b_only": 0,
+   "p": 0.5
+  }
+ },
+ "E2": {
+  "patch": {
+   "n": 11,
+   "functional_ok": 8,
+   "apply_ok": 8,
+   "rejected": 2,
+   "wrong_location": 1
+  },
+  "str_replace": {
+   "n": 11,
+   "functional_ok": 5,
+   "apply_ok": 5,
+   "rejected": 5,
+   "wrong_location": 1
+  },
+  "hash_anchor": {
+   "n": 11,
+   "functional_ok": 11,
+   "apply_ok": 11
+  }
+ },
+ "A_cells": {
+  "good": {
+   "n": 72,
+   "correct": 26,
+   "pct": 36.1,
+   "calls": 2.47,
+   "tool_calls": 2.01,
+   "visible_errors": 0.06,
+   "no_answer": 19,
+   "hit_limit": 0,
+   "tokens": 1549,
+   "wall": 8.4
+  },
+  "vague_desc": {
+   "n": 72,
+   "correct": 16,
+   "pct": 22.2,
+   "calls": 2.33,
+   "tool_calls": 2.08,
+   "visible_errors": 0.5,
+   "no_answer": 32,
+   "hit_limit": 1,
+   "tokens": 1231,
+   "wall": 20.3
+  },
+  "raw_errors": {
+   "n": 72,
+   "correct": 25,
+   "pct": 34.7,
+   "calls": 2.5,
+   "tool_calls": 2.11,
+   "visible_errors": 0,
+   "no_answer": 18,
+   "hit_limit": 0,
+   "tokens": 1568,
+   "wall": 69.5
+  }
+ },
+ "A_tests": {
+  "good vs vague_desc": {
+   "pairs": 72,
+   "diff_pp": 13.9,
+   "ci_pp": [
+    -6.9,
+    31.9
+   ],
+   "a_only": 19,
+   "b_only": 9,
+   "p": 0.08715855330228806
+  },
+  "good vs raw_errors": {
+   "pairs": 72,
+   "diff_pp": 1.4,
+   "ci_pp": [
+    -6.9,
+    8.3
+   ],
+   "a_only": 8,
+   "b_only": 7,
+   "p": 1.0
+  }
+ },
+ "B_cells": {
+  "tdd": {
+   "n": 15,
+   "success": 14,
+   "pct": 93.3,
+   "calls": 1.27,
+   "tokens": 736,
+   "budget_hit": 1
+  },
+  "tdd_min": {
+   "n": 14,
+   "success": 12,
+   "pct": 85.7,
+   "calls": 1.57,
+   "tokens": 926,
+   "budget_hit": 2
+  }
+ },
+ "B_test": {
+  "pairs": 14,
+  "diff_pp": 7.1,
+  "ci_pp": [
+   0.0,
+   21.4
+  ],
+  "a_only": 1,
+  "b_only": 0,
+  "p": 1.0
+ }
+}
